@@ -1,0 +1,47 @@
+Collecting pandas
+  Using cached pandas-3.0.3-cp311-cp311-win_amd64.whl (9.9 MB)
+Collecting numpy
+  Using cached numpy-2.4.6-cp311-cp311-win_amd64.whl (12.6 MB)
+Collecting statsmodels
+  Downloading statsmodels-0.14.6-cp311-cp311-win_amd64.whl (9.6 MB)
+     ---------------------------------------- 9.6/9.6 MB 317.0 kB/s eta 0:00:00
+Collecting scipy
+  Downloading scipy-1.17.1-cp311-cp311-win_amd64.whl (36.6 MB)
+     -------------------------------------- 36.6/36.6 MB 319.8 kB/s eta 0:00:00
+Collecting matplotlib
+  Downloading matplotlib-3.11.0-cp311-cp311-win_amd64.whl (9.3 MB)
+     ---------------------------------------- 9.3/9.3 MB 234.3 kB/s eta 0:00:00
+Collecting seaborn
+  Downloading seaborn-0.13.2-py3-none-any.whl (294 kB)
+     ------------------------------------ 294.9/294.9 kB 111.8 kB/s eta 0:00:00
+Collecting openpyxl
+  Using cached openpyxl-3.1.5-py2.py3-none-any.whl (250 kB)
+Collecting python-dateutil>=2.8.2
+  Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Collecting tzdata
+  Using cached tzdata-2026.2-py2.py3-none-any.whl (349 kB)
+Collecting patsy>=0.5.6
+  Downloading patsy-1.0.2-py2.py3-none-any.whl (233 kB)
+     ------------------------------------ 233.3/233.3 kB 317.3 kB/s eta 0:00:00
+Collecting packaging>=21.3
+  Using cached packaging-26.2-py3-none-any.whl (100 kB)
+Collecting contourpy>=1.0.1
+  Using cached contourpy-1.3.3-cp311-cp311-win_amd64.whl (225 kB)
+Collecting cycler>=0.10
+  Using cached cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Collecting fonttools>=4.22.0
+  Downloading fonttools-4.63.0-cp311-cp311-win_amd64.whl (2.4 MB)
+     ---------------------------------------- 2.4/2.4 MB 233.2 kB/s eta 0:00:00
+Collecting kiwisolver>=1.3.1
+  Downloading kiwisolver-1.5.0-cp311-cp311-win_amd64.whl (73 kB)
+     --------------------------------------- 73.5/73.5 kB 48.2 kB/s eta 0:00:00
+Collecting pillow>=9
+  Using cached pillow-12.2.0-cp311-cp311-win_amd64.whl (7.1 MB)
+Collecting pyparsing>=3
+  Downloading pyparsing-3.3.2-py3-none-any.whl (122 kB)
+     ------------------------------------- 122.8/122.8 kB 79.1 kB/s eta 0:00:00
+Collecting et-xmlfile
+  Using cached et_xmlfile-2.0.0-py3-none-any.whl (18 kB)
+Collecting six>=1.5
+  Using cached six-1.17.0-py2.py3-none-any.whl (11 kB)
+Installing collected packages: tzdata, six, pyparsing, pillow, packaging, numpy, kiwisolver, fonttools, et-xmlfile, cycler, scipy, python-dateutil, patsy, openpyxl, contourpy, pandas, matplotlib, statsmodels, seaborn
